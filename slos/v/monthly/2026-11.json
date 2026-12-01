@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "chart_version": "",
+  "region": "global",
+  "period": "2026-11",
+  "computed_at": "2026-12-01T20:42:55Z",
+  "rollup_run_id": "01a23358-9f66-7f92-bc2a-21818578b021",
+  "slos": {
+    "L2_AVAILABILITY": {
+      "target": 0.995,
+      "achieved": null,
+      "verdict": "indeterminate",
+      "numerator": 0,
+      "denominator": 0,
+      "error_budget_consumed_pct": 0.0
+    },
+    "L2_LATENCY_P95": {
+      "target": 0.99,
+      "achieved": null,
+      "verdict": "indeterminate",
+      "numerator": 0,
+      "denominator": 0,
+      "error_budget_consumed_pct": 0.0
+    },
+    "REPLICATION_LAG_P99": {
+      "target": 0.99,
+      "achieved": null,
+      "verdict": "indeterminate",
+      "numerator": 0,
+      "denominator": 0,
+      "error_budget_consumed_pct": 0.0
+    },
+    "SWARM_RECOVERY_TIME": {
+      "target": 0.99,
+      "achieved": null,
+      "verdict": "indeterminate",
+      "numerator": 0,
+      "denominator": 0,
+      "error_budget_consumed_pct": 0.0
+    }
+  },
+  "missing_days": [
+    "2026-11-01",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
+  ],
+  "stability_contract_version": "1.4"
+}
